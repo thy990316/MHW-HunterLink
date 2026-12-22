@@ -1,0 +1,15 @@
+.research/
+**/bin/
+**/obj/
+artifacts/
+tools/
+*.user
+*.log
+build/
+src/ScreenCrosshair/
+*.pdb
+imgui.xml
+docs/gathering-policy-v3.md
+__pycache__/
+*.py[cod]
+assets/
