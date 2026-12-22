@@ -6,7 +6,7 @@ HUNTERLINK 是为 Windows 版《怪物猎人：世界》制作的 Stracker’s L
 **目标游戏构建：** Monster Hunter: World Iceborne `421810`
 **图形模式：** DirectX 11
 
-[下载最新安装包](https://github.com/thy990316/MHW-HunterLink/releases/latest) · [查看版本记录](CHANGELOG.md) · [第三方声明](THIRD_PARTY_NOTICES.md)
+[下载 Releases 中的安装包](https://github.com/thy990316/MHW-HunterLink/releases) · [查看版本记录](CHANGELOG.md) · [第三方声明](THIRD_PARTY_NOTICES.md)
 
 ## 管理界面
 
